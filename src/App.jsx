@@ -493,7 +493,7 @@ function App() {
             <BrandMark footer />
             <p>Quality concrete work built to last. Proudly serving our community with honesty, integrity, and hard work.</p>
             <div className="social-links" aria-label="Social links">
-              <a href="#home" aria-label="Facebook">f</a>
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
               <a href="#home" aria-label="Instagram">i</a>
               <a href="#home" aria-label="Google">G</a>
             </div>

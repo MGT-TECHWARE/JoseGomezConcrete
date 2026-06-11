@@ -1,0 +1,34 @@
+{
+  "name": "concrete",
+  "build": {
+    "install": "npm ci --no-audit --no-fund",
+    "command": "npm run build",
+    "output": "dist"
+  },
+  "primaryColor": "#ed1717",
+  "colorVariants": [
+    { "find": "#b70d0d", "factor": 0.72 },
+    { "find": "#ff2525", "factor": 1.08 },
+    { "find": "237, 23, 23", "rgb": true },
+    { "find": "203, 13, 13", "rgb": true, "factor": 0.86 }
+  ],
+  "logoTargets": [
+    "src/assets/logo.png",
+    "public/favicon.png"
+  ],
+  "removeFiles": ["wrangler.toml"],
+  "replacements": [
+    { "find": "JGC Jose Gomez Concrete", "replace": "{{business_name}}" },
+    { "find": "Jose Gomez Concrete", "replace": "{{business_name}}" },
+    { "find": "Thank you JGC!", "replace": "Thank you!" },
+    { "find": "JGC did an amazing job", "replace": "They did an amazing job" },
+    { "find": "JGC", "replace": "{{business_name}}" },
+    { "find": "serving our community", "replace": "serving {{service_area}}" },
+    { "find": "123 Concrete Way", "replace": "Serving" },
+    { "find": "Yourtown, TX 75001", "replace": "{{service_area}}" },
+    { "find": "(555) 123-4567", "replace": "{{phone_formatted}}" },
+    { "find": "+15551234567", "replace": "{{phone_e164}}" },
+    { "find": "info@jgcconcrete.com", "replace": "{{email}}" },
+    { "find": "https://www.facebook.com/", "replace": "{{facebook}}" }
+  ]
+}
