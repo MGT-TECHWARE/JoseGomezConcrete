@@ -394,7 +394,7 @@ function App() {
 
             <div className="project-strip" aria-label="Recent concrete project photos">
               {projects.map((project) => (
-                <img key={project.alt} src={project.image} alt={project.alt} loading="lazy" />
+                <img key={project.image} src={project.image} alt="" loading="lazy" />
               ))}
             </div>
           </div>
